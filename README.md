@@ -1,0 +1,2 @@
+# loja-vendas.SQLite
+Projeto SQLITE PRODUTOS e VENDAS COM JOIN GROUP BY.
